@@ -1,0 +1,511 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Professional Virtual Assistant portfolio of Julie Ann Joy Sarabia, specializing in Administrative Support and Lead Generation.">
+<title>Julie Ann Joy Sarabia | Virtual Assistant</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --mocha: #855835;
+  --sage: #738561;
+  --cream: #F3E4C9;
+  --taupe: #BFA28C;
+  --ink: #292722;
+  --white: #fffdf9;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  color: var(--ink);
+  background: var(--white);
+  line-height: 1.7;
+}
+
+a { color: inherit; text-decoration: none; }
+
+.container {
+  width: min(1120px, 90%);
+  margin: auto;
+}
+
+nav {
+  background: var(--white);
+  padding: 20px 0;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  border-bottom: 1px solid #eee7dc;
+}
+
+.nav-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo {
+  color: var(--mocha);
+  font-family: 'Playfair Display', serif;
+  font-size: 23px;
+  font-weight: 700;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.nav-links a:hover { color: var(--sage); }
+
+.hero {
+  background: var(--cream);
+  padding: 105px 0;
+  overflow: hidden;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.3fr .7fr;
+  gap: 65px;
+  align-items: center;
+}
+
+.eyebrow {
+  color: var(--sage);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 22px;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: clamp(42px, 6vw, 72px);
+  color: var(--mocha);
+  margin-bottom: 25px;
+}
+
+.hero-description {
+  max-width: 560px;
+  font-size: 15px;
+  color: #59554d;
+  margin-bottom: 32px;
+}
+
+.hero-name {
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.hero-card {
+  background: var(--taupe);
+  min-height: 390px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+  position: relative;
+}
+
+.hero-card-inner {
+  border: 1px solid rgba(255,255,255,.65);
+  width: 100%;
+  height: 330px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+}
+
+.hero-card-inner strong {
+  font-family: 'Playfair Display', serif;
+  font-size: 75px;
+  font-weight: 400;
+}
+
+.hero-card-inner span {
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--mocha);
+  color: white;
+  padding: 14px 25px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  transition: .2s;
+}
+
+.btn:hover { background: var(--sage); }
+
+section { padding: 90px 0; }
+
+.section-label {
+  color: var(--sage);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+}
+
+.section-title {
+  font-size: clamp(32px, 4vw, 46px);
+  color: var(--mocha);
+  margin-bottom: 25px;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 70px;
+  align-items: center;
+}
+
+.about-note {
+  background: var(--cream);
+  padding: 42px;
+  border-left: 5px solid var(--sage);
+}
+
+.about-note h3 {
+  color: var(--mocha);
+  font-size: 27px;
+  margin-bottom: 15px;
+}
+
+p { font-size: 14px; color: #625e56; }
+
+.services { background: #f8f5ef; }
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  margin-top: 40px;
+}
+
+.service-card {
+  background: white;
+  padding: 38px;
+  border: 1px solid #e8dfd3;
+  transition: .2s;
+}
+
+.service-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--sage);
+}
+
+.service-number {
+  font-size: 12px;
+  color: var(--sage);
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+.service-card h3 {
+  font-size: 27px;
+  color: var(--mocha);
+  margin: 18px 0 14px;
+}
+
+.service-card ul {
+  padding-left: 18px;
+  margin-top: 18px;
+  color: #625e56;
+  font-size: 13px;
+}
+
+.service-card li { margin-bottom: 9px; }
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-top: 35px;
+}
+
+.skill {
+  background: var(--cream);
+  padding: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  text-align: center;
+  color: var(--mocha);
+}
+
+.work { background: #f8f5ef; }
+
+.work-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  margin-top: 35px;
+}
+
+.work-card {
+  background: white;
+  padding: 30px;
+  border-bottom: 3px solid var(--sage);
+}
+
+.work-card h3 {
+  color: var(--mocha);
+  font-size: 23px;
+  margin-bottom: 12px;
+}
+
+.work-tag {
+  display: inline-block;
+  color: var(--sage);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+}
+
+.contact {
+  background: var(--cream);
+  text-align: center;
+}
+
+.contact .section-title { margin-bottom: 18px; }
+
+.contact p {
+  max-width: 580px;
+  margin: 0 auto 28px;
+}
+
+footer {
+  background: var(--ink);
+  color: var(--cream);
+  text-align: center;
+  padding: 28px 15px;
+  font-size: 11px;
+}
+
+footer p { color: var(--cream); }
+
+@media (max-width: 760px) {
+  .nav-inner { flex-direction: column; }
+  .nav-links { gap: 13px; flex-wrap: wrap; justify-content: center; }
+  .hero { padding: 65px 0; }
+  .hero-grid, .about-grid { grid-template-columns: 1fr; gap: 35px; }
+  .hero-card { min-height: 300px; }
+  .hero-card-inner { height: 250px; }
+  .service-grid, .work-grid { grid-template-columns: 1fr; }
+  .skills-grid { grid-template-columns: repeat(2, 1fr); }
+  section { padding: 65px 0; }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="container nav-inner">
+    <a class="logo" href="#home">Julie Ann Joy Sarabia</a>
+    <div class="nav-links">
+      <a href="#home">HOME</a>
+      <a href="#about">ABOUT</a>
+      <a href="#services">SERVICES</a>
+      <a href="#portfolio">PORTFOLIO</a>
+      <a href="#contact">CONTACT</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="home">
+  <div class="container hero-grid">
+    <div>
+      <div class="eyebrow">Your Reliable Virtual Assistant</div>
+      <div class="hero-name">JULIE ANN JOY SARABIA</div>
+      <h1>Creating clarity. Organizing possibilities.</h1>
+      <p class="hero-description">
+        Helping growing businesses stay organized and build meaningful
+        connections through dependable Administrative Support and
+        strategic Lead Generation assistance.
+      </p>
+      <a href="#services" class="btn">EXPLORE MY SERVICES</a>
+    </div>
+    <div class="hero-card">
+      <div class="hero-card-inner">
+        <strong>JAJ</strong>
+        <span>CREATIVE · ORGANIZED · RELIABLE</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="container about-grid">
+    <div>
+      <div class="section-label">GET TO KNOW ME</div>
+      <h2 class="section-title">Professional support with purpose.</h2>
+      <p>
+        Hello! I'm Julie Ann Joy Sarabia, a Virtual Assistant focused
+        on helping entrepreneurs and growing businesses manage essential
+        operations more efficiently.
+      </p>
+      <br>
+      <p>
+        I value organization, accuracy, thoughtful execution, and clear
+        communication. I believe that reliable support creates more
+        opportunities for business owners to focus on what matters most.
+      </p>
+      <br>
+      <p>
+        My approach combines administrative organization, research,
+        attention to detail, and a commitment to continuous learning.
+      </p>
+    </div>
+    <div class="about-note">
+      <h3>My Professional Philosophy</h3>
+      <p>
+        Every task deserves attention. Every process deserves structure.
+        Every client deserves dependable support.
+      </p>
+      <br>
+      <p>
+        My goal is to become a trusted support partner who contributes
+        to smoother workflows and better-organized business operations.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="container">
+    <div class="section-label">WHAT I CAN DO FOR YOU</div>
+    <h2 class="section-title">My Core Services</h2>
+    <p>Practical support designed to help businesses work smarter.</p>
+
+    <div class="service-grid">
+      <div class="service-card">
+        <span class="service-number">01 / CORE SERVICE</span>
+        <h3>Administrative Support</h3>
+        <p>Keeping everyday business operations organized and manageable.</p>
+        <ul>
+          <li>Email and inbox organization</li>
+          <li>Data entry and spreadsheet management</li>
+          <li>Document preparation and organization</li>
+          <li>Administrative task coordination</li>
+          <li>Records and information management</li>
+        </ul>
+      </div>
+
+      <div class="service-card">
+        <span class="service-number">02 / CORE SERVICE</span>
+        <h3>Lead Generation</h3>
+        <p>Supporting business growth through organized prospect research.</p>
+        <ul>
+          <li>Prospect and business research</li>
+          <li>Lead sourcing and data collection</li>
+          <li>Lead list building and verification</li>
+          <li>Google Sheets CRM organization</li>
+          <li>Lead tracking and follow-up coordination</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="container">
+    <div class="section-label">MY CAPABILITIES</div>
+    <h2 class="section-title">Skills & Tools</h2>
+    <p>Tools and capabilities I use to support organized workflows.</p>
+
+    <div class="skills-grid">
+      <div class="skill">Google Workspace</div>
+      <div class="skill">Google Sheets</div>
+      <div class="skill">Microsoft Office</div>
+      <div class="skill">Canva</div>
+      <div class="skill">Email Management</div>
+      <div class="skill">Online Research</div>
+      <div class="skill">Data Organization</div>
+      <div class="skill">CRM Organization</div>
+      <div class="skill">Make Automation</div>
+    </div>
+  </div>
+</section>
+
+<section class="work" id="portfolio">
+  <div class="container">
+    <div class="section-label">SELECTED WORK</div>
+    <h2 class="section-title">My Portfolio Projects</h2>
+    <p>A selection of practical projects demonstrating my approach.</p>
+
+    <div class="work-grid">
+      <div class="work-card">
+        <span class="work-tag">ADMINISTRATIVE SUPPORT · SAMPLE PROJECT</span>
+        <h3>Organized Inbox Workflow</h3>
+        <p>
+          An email organization concept featuring structured labels,
+          categorization, and a more manageable inbox workflow.
+        </p>
+      </div>
+
+      <div class="work-card">
+        <span class="work-tag">LEAD GENERATION · SAMPLE PROJECT</span>
+        <h3>Lead Tracking System</h3>
+        <p>
+          A structured lead management concept using Google Sheets
+          to organize prospects, track progress, and manage follow-ups.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="section-label">LET'S CONNECT</div>
+    <h2 class="section-title">Let's make work flow better.</h2>
+    <p>
+      Looking for dependable administrative support or organized
+      lead generation assistance? I'd love to connect and learn
+      how I can support your business.
+    </p>
+    <p><strong>Julie Ann Joy Sarabia</strong></p>
+    <a href="mailto:YOUR_EMAIL_HERE" class="btn">EMAIL ME</a>
+    <p style="font-size:10px;margin-top:15px;">
+      Replace YOUR_EMAIL_HERE with your professional email address.
+    </p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Julie Ann Joy Sarabia. All rights reserved.</p>
+  <p>Behind your success. Beyond expectations.</p>
+</footer>
+
+</body>
+</html>
