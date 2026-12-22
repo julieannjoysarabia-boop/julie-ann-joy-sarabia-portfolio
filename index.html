@@ -82,6 +82,21 @@ header {
   letter-spacing: 2px;
 }
 
+.brand-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.brand-tagline {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 9px;
+  letter-spacing: 1px;
+  color: var(--sage);
+  font-style: italic;
+}
+  
+
 .nav-links {
   display: flex;
   gap: 26px;
@@ -431,7 +446,10 @@ footer span { color: var(--cream); }
 
 <header>
   <div class="container nav">
-    <a class="brand" href="#home">Cher JAJ VA Studio</a>
+    <div class="brand-wrap">
+  <a class="brand" href="#home">Cher JAJ VA Studio</a>
+  <span class="brand-tagline">Behind your success. Beyond expectations.</span>
+</div>
     <nav class="nav-links">
       <a href="#home">HOME</a>
       <a href="#about">ABOUT</a>
